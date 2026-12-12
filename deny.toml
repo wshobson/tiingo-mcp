@@ -13,8 +13,8 @@ all-features = true
 yanked = "deny"
 unmaintained = "all"
 ignore = [
-  # rmcp 3.10.0 requires chrono. Revisit when rmcp drops this dependency.
-  { id = "RUSTSEC-2026-0543", reason = "chrono is unmaintained and has no fixed release" },
+  # Revisit when the application and its schemas migrate away from chrono.
+  { id = "RUSTSEC-2026-0543", reason = "REST dates, WebSocket timestamps and schemars/chrono04 still require chrono, which has no fixed release" },
 ]
 
 [licenses]
