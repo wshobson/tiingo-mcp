@@ -1,5 +1,17 @@
 # Changelog
 
+## 2.3.4 (Unreleased)
+
+### Security
+
+- Updated url to 2.5.9 to fix RUSTSEC-2026-0592.
+- Updated serde_json to 1.0.157 to fix RUSTSEC-2026-0649, RUSTSEC-2026-0650 and RUSTSEC-2026-0659.
+
+### Dependencies
+
+- Updated rmcp to 3.12.0, bytes to 1.12.2, rand to 0.10.4 and clap to 4.6.10.
+- Replaced yanked releases of serde, serde_core, serde_derive and pin-project-lite.
+
 ## 2.3.3 (2026-11-21)
 
 - Updated guidance for 24x5 consolidated equities, BOATS, previous-close rollover, explicit bar volume, and permanent identifiers for fundamentals.
