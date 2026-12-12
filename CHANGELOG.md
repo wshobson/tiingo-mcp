@@ -1,6 +1,6 @@
 # Changelog
 
-## 2.3.4 (2026-12-12)
+## 2.3.4 (Unreleased)
 
 ### Security
 
